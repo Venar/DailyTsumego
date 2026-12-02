@@ -1,210 +1,198 @@
 {
   "schema_version": 1,
-  "date": "2026-12-01",
-  "date_display": "DEC 1, 2026",
+  "date": "2026-12-02",
+  "date_display": "DEC 2, 2026",
   "band_key": "dan",
   "band_label": "Dan",
-  "rank_requested": "4d",
-  "rank_display": "4D",
-  "problem_id": "66b04dff-3bcf-40e9-92d2-9a8522bc844d",
+  "rank_requested": "3d",
+  "rank_display": "3D",
+  "problem_id": "224a19aa-7d2c-41e5-a80e-5d6cb75d1807",
   "description": "Black to play",
   "player": "black",
   "board_size": 19,
   "crop": {
-    "x": 1,
-    "y": 0,
+    "x": 0,
+    "y": 10,
     "side": 9
   },
   "grid_x": [
     {
       "p": 92,
-      "l": "B"
+      "l": "A"
     },
     {
       "p": 132,
-      "l": "C"
+      "l": "B"
     },
     {
       "p": 172,
-      "l": "D"
+      "l": "C"
     },
     {
       "p": 212,
-      "l": "E"
+      "l": "D"
     },
     {
       "p": 252,
-      "l": "F"
+      "l": "E"
     },
     {
       "p": 292,
-      "l": "G"
+      "l": "F"
     },
     {
       "p": 332,
-      "l": "H"
+      "l": "G"
     },
     {
       "p": 372,
-      "l": "J"
+      "l": "H"
     },
     {
       "p": 412,
-      "l": "K"
+      "l": "J"
     }
   ],
   "grid_y": [
     {
       "p": 102,
-      "l": "19"
+      "l": "9"
     },
     {
       "p": 142,
-      "l": "18"
+      "l": "8"
     },
     {
       "p": 182,
-      "l": "17"
+      "l": "7"
     },
     {
       "p": 222,
-      "l": "16"
+      "l": "6"
     },
     {
       "p": 262,
-      "l": "15"
+      "l": "5"
     },
     {
       "p": 302,
-      "l": "14"
+      "l": "4"
     },
     {
       "p": 342,
-      "l": "13"
+      "l": "3"
     },
     {
       "p": 382,
-      "l": "12"
+      "l": "2"
     },
     {
       "p": 422,
-      "l": "11"
+      "l": "1"
     }
   ],
   "stones": [
     {
       "x": 132,
-      "y": 142,
+      "y": 342,
       "c": "B",
       "r": 14
     },
     {
-      "x": 212,
-      "y": 142,
+      "x": 252,
+      "y": 342,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 252,
+      "y": 382,
       "c": "B",
       "r": 14
     },
     {
       "x": 332,
-      "y": 182,
-      "c": "B",
-      "r": 14
-    },
-    {
-      "x": 372,
-      "y": 142,
-      "c": "B",
-      "r": 14
-    },
-    {
-      "x": 92,
-      "y": 142,
+      "y": 262,
       "c": "W",
       "r": 14
     },
     {
-      "x": 132,
-      "y": 222,
+      "x": 172,
+      "y": 302,
       "c": "W",
       "r": 14
     },
     {
       "x": 252,
-      "y": 222,
+      "y": 302,
+      "c": "W",
+      "r": 14
+    },
+    {
+      "x": 292,
+      "y": 342,
       "c": "W",
       "r": 14
     },
     {
       "x": 332,
-      "y": 222,
-      "c": "W",
-      "r": 14
-    },
-    {
-      "x": 372,
-      "y": 182,
-      "c": "W",
-      "r": 14
-    },
-    {
-      "x": 412,
-      "y": 142,
+      "y": 382,
       "c": "W",
       "r": 14
     }
   ],
   "moves": [
     {
-      "x": 132,
-      "y": 102,
-      "c": "W",
+      "x": 92,
+      "y": 382,
+      "c": "B",
       "n": 1,
-      "coord": "C-19",
+      "coord": "A-2",
       "r": 14,
       "ly": 314
     },
     {
-      "x": 252,
-      "y": 102,
-      "c": "B",
+      "x": 132,
+      "y": 422,
+      "c": "W",
       "n": 2,
-      "coord": "F-19",
+      "coord": "B-1",
       "r": 14,
       "ly": 338
     },
     {
       "x": 292,
-      "y": 142,
-      "c": "W",
+      "y": 422,
+      "c": "B",
       "n": 3,
-      "coord": "G-18",
+      "coord": "F-1",
       "r": 14,
       "ly": 362
     },
     {
-      "x": 292,
-      "y": 182,
-      "c": "B",
+      "x": 132,
+      "y": 382,
+      "c": "W",
       "n": 4,
-      "coord": "G-17",
+      "coord": "B-2",
       "r": 14,
       "ly": 386
     },
     {
-      "x": 172,
-      "y": 102,
-      "c": "W",
+      "x": 212,
+      "y": 422,
+      "c": "B",
       "n": 5,
-      "coord": "D-19",
+      "coord": "D-1",
       "r": 14,
       "ly": 410
     },
     {
-      "x": 372,
-      "y": 102,
-      "c": "B",
+      "x": 92,
+      "y": 342,
+      "c": "W",
       "n": 6,
-      "coord": "J-19",
+      "coord": "A-3",
       "r": 14,
       "ly": 434
     }
@@ -212,40 +200,40 @@
   "solution_line": [
     {
       "n": 1,
-      "c": "W",
-      "coord": "C-19"
+      "c": "B",
+      "coord": "A-2"
     },
     {
       "n": 2,
-      "c": "B",
-      "coord": "F-19"
+      "c": "W",
+      "coord": "B-1"
     },
     {
       "n": 3,
-      "c": "W",
-      "coord": "G-18"
+      "c": "B",
+      "coord": "F-1"
     },
     {
       "n": 4,
-      "c": "B",
-      "coord": "G-17"
+      "c": "W",
+      "coord": "B-2"
     },
     {
       "n": 5,
-      "c": "W",
-      "coord": "D-19"
+      "c": "B",
+      "coord": "D-1"
     },
     {
       "n": 6,
-      "c": "B",
-      "coord": "J-19"
+      "c": "W",
+      "coord": "A-3"
     },
     {
       "n": 7,
-      "c": "W",
-      "coord": "G-19"
+      "c": "B",
+      "coord": "C-1"
     }
   ],
   "more_moves_label": "+1 more move(s) in archive",
-  "sgf_content": "(;AW[bb]AW[bc]AW[cd]AW[ed]AW[fd]AB[cb]AB[db]AB[eb]AB[fc]AB[hc]AB[hb]AB[ib]AW[hd]AW[ie]AW[ic]AW[jc]AW[jb](;W[ca](;B[fa](;W[gb];B[gc](;W[da];B[ia];W[ga]C[CORRECT])(;W[ia];B[da]))(;W[da];B[gb])(;W[ia];B[gb](;W[ha];B[da])(;W[da];B[ha]))(;W[gc];B[gb];W[gd];B[ec]))(;B[gb];W[fa];B[ga];W[ia]C[CORRECT])(;B[gc](;W[ia];B[fa];W[da];B[ha];W[gb]C[CORRECT])(;W[da];B[fa];W[ia];B[ha];W[gb]C[CORRECT])(;W[fa];B[ga](;W[da];B[fb])(;W[fb];B[ia])(;W[ia];B[fb]))(;W[ga];B[fa](;W[gb];B[da])(;W[ia];B[gb])(;W[da];B[gb]))(;W[ha];B[ga];W[fa];B[ia])(;W[ea];B[fa]))(;B[ia];W[da];B[ea];W[gb];B[gc];W[ga]C[CORRECT])(;B[da];W[fa];B[ga];W[ia](;B[gc];W[fb]C[CORRECT])(;B[fb];W[gc]C[CORRECT])))(;W[fa];B[gc](;W[ca];B[ga](;W[fb];B[ia])(;W[ia];B[fb])(;W[da];B[ea](;W[fb];B[ia])(;W[ia];B[fb])))(;W[ia];B[ga](;W[fb];B[ca];W[ea];B[ec])(;W[ca];B[fb]))(;W[ga];B[ca](;W[ea];B[ia](;W[fb];B[ec])(;W[ec];B[fb]))(;W[ia];B[ha];W[ea];B[fb]))(;W[ea];B[ga](;W[fb];B[ia])(;W[ia];B[fb]))(;W[ha];B[ia](;W[ga];B[ca];W[ea];B[ec])(;W[gb];B[ea](;W[ca];B[fb])(;W[ga];B[ca]))(;W[ca];B[ga]))(;W[ba];B[ga])(;W[ja];B[ga]))(;W[ga];B[fa](;W[gb];B[gc](;W[ia];B[ha])(;W[ca];B[da])(;W[fb];B[ha](;W[gb];B[ca])(;W[ca];B[da])))(;W[gc];B[gb](;W[ec];B[gd])(;W[gd];B[ec]))(;W[ia];B[ha](;W[gc];B[gb])(;W[gb];B[gc]))(;W[ca];B[da]))(;W[ia];B[fa](;W[gb];B[gc];W[ga];B[ha])(;W[ha];B[gb])(;W[ca];B[da])(;W[gc];B[gb](;W[ec];B[gd];W[ge];B[gc])(;W[gd];B[ec])))(;W[gc];B[gb](;W[fa];B[ia](;W[ga];B[ca](;W[fb];B[ec](;W[gd];B[ea])(;W[ea];B[gd];W[ge];B[gc]))(;W[ea];B[gd];W[ge];B[gc](;W[fb];B[ec])(;W[ec];B[fb]))(;W[ec];B[gd];W[ge];B[gc](;W[fb];B[ea])(;W[ea];B[fb])))(;W[fb];B[gd](;W[ec];B[ea])(;W[ge];B[ea](;W[ca];B[ga])(;W[ga];B[ca])(;W[gc];B[ec]))(;W[ga];B[ca];W[ec];B[ea])(;W[ea];B[ga])(;W[ca];B[ga]))(;W[ca];B[ga])(;W[ea];B[ga])(;W[gd];B[ga])(;W[ec];B[gd];W[ge];B[ca](;W[ea];B[ga])(;W[ga];B[ea])(;W[fb];B[gc](;W[ga];B[ea])(;W[ea];B[ga]))))(;W[ec];B[gd];W[ge];B[fa];W[gc];B[fb])(;W[ia];B[fa](;W[ec];B[gd];W[ge];B[gc])(;W[gd];B[ec]))(;W[ca];B[fa](;W[gd];B[ec])(;W[ec];B[gd];W[ge];B[gc])(;W[ia];B[gd])(;W[da];B[ia](;W[ec];B[gd])(;W[gd];B[ec])))(;W[gd];B[fa](;W[ec];B[fb])(;W[ia];B[ha](;W[ec];B[fb])(;W[ca];B[da];W[ec];B[fb]))(;W[ca];B[da](;W[ia];B[ha];W[ec];B[fb])(;W[ec];B[fb])))(;W[ha];B[ia])(;W[da];B[ca])(;W[ea];B[fa])(;W[ga];B[fa](;W[ec];B[gd])(;W[gd];B[ec])))(;W[gb];B[gc](;W[ga];B[fa](;W[ia];B[ha])(;W[ca];B[da])(;W[fb];B[ha](;W[gb];B[ca])(;W[ca];B[da])))(;W[fa];B[fb](;W[ga];B[ca];W[ia](;B[ea])(;B[ha];W[ea];B[da]))(;W[ia];B[ga])(;W[ca];B[ga]))(;W[ca];B[ga](;W[ia];B[fb])(;W[da];B[ia]))(;W[ha](;B[ia](;W[fa];B[ca];W[ea];B[fb];W[ga];B[da];W[ga];B[fa])(;W[ca];B[fa](;W[ga];B[da])(;W[da];B[ga]))(;W[fb];B[ga])(;W[ea];B[ga])(;W[ga];B[ca];W[ea];B[fa])(;W[ec];B[ga]))(;B[fb](;W[ga];B[fa])(;W[ia];B[ga])(;W[ca];B[ga])(;W[fa];B[ia](;W[ga];B[ea](;W[ga];B[ca])(;W[ca];B[ga]))(;W[ca];B[ga])(;W[ea];B[ga]))))(;W[ia];B[ga];W[ca];B[da]))(;W[ec];B[gc](;W[fa];B[fb];W[ga];B[ca](;W[ea];B[ia])(;W[ia];B[ha];W[ea])(;W[ha];B[ia];W[ea]))(;W[ga];B[fa];W[ia];B[ha])(;W[ia];B[fa])(;W[ca];B[ga];W[da](;B[ea](;W[fb];B[ia])(;W[ia];B[fb]))(;B[ia];W[ea];B[fb])))(;W[fb];B[fa])(;W[da];B[ca])(;W[ea];B[fa])(;W[ha];B[ia])(;W[gd];B[gc](;W[fa];B[ga])(;W[ga];B[fa])(;W[ia];B[fa])(;W[ca];B[ga])(;W[ea];B[fa]))(;W[ba];B[fa])(;W[ja];B[fa]))"
+  "sgf_content": "(;AW[go]AW[bp]AW[cp]AW[dp]AW[ep]AW[cq]AW[fq]AW[gq]AW[gr]AW[gs]AB[bq]AB[dq]AB[eq]AB[cr]AB[er]AB[fr](;B[ar];W[bs](;B[fs];W[br](;B[ds];W[aq];B[cs]C[CORRECT])(;B[aq];W[cs](;B[ds])(;B[dr];W[ds]))(;B[cs];W[aq];B[ds]C[CORRECT]))(;B[cs];W[es])(;B[br];W[es])(;B[es];W[br])(;B[ds];W[fs](;B[es];W[br])(;B[br];W[es])(;B[cs];W[es])))(;B[br];W[es](;B[ds];W[fs](;B[dr];W[aq];B[ar];W[bs])(;B[bs];W[dr])(;B[aq];W[dr]))(;B[aq];W[ds](;B[cs];W[as])(;B[dr];W[fs](;B[cs];W[as])(;B[as];W[cs]))(;B[as];W[cs])(;B[fs];W[dr]))(;B[dr];W[fs](;B[ds];W[aq];B[ar];W[bs])(;B[aq];W[ds];B[cs];W[as])))(;B[aq];W[es](;B[bs];W[ds](;B[ar];W[cs])(;B[cs];W[ar])(;B[dr];W[fs](;B[ar];W[cs])(;B[cs];W[ar])))(;B[ds];W[fs](;B[bs];W[dr](;B[ar];W[cs])(;B[cs];W[ar]))(;B[dr];W[br])(;B[br];W[dr]))(;B[dr];W[fs](;B[bs];W[ds](;B[ar];W[cs])(;B[cs];W[ar]))(;B[br];W[ds](;B[cs];W[as])(;B[as];W[cs]))))(;B[bs];W[aq](;B[ar];W[br])(;B[br];W[ds](;B[ar];W[es])(;B[es];W[ar]))(;B[ds];W[fs](;B[br];W[es](;B[ar];W[dr])(;B[dr];W[ar]))(;B[es];W[br])(;B[ar];W[br]))(;B[fs];W[ds](;B[br];W[ar])(;B[ar];W[br])(;B[dr];W[br])))(;B[ds];W[fs](;B[es];W[br])(;B[bs];W[aq](;B[ar];W[br])(;B[br];W[es](;B[ar];W[dr])(;B[dr];W[ar]))(;B[es];W[br]))(;B[ar];W[bs](;B[es];W[br])(;B[br];W[es]))(;B[br];W[es](;B[dr];W[aq])(;B[bs];W[dr])(;B[aq];W[dr])))(;B[fs];W[ds](;B[ar];W[dr](;B[bs]C[CORRECT])(;B[cs];W[es];B[bs]C[CORRECT]))(;B[bs];W[aq](;B[br];W[ar])(;B[ar];W[br]))(;B[br];W[dr];B[cs];W[es])(;B[cs];W[br])(;B[dr];W[br]))(;B[es];W[br]))"
 }
