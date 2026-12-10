@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "date": "2026-12-08",
-  "date_display": "DEC 8, 2026",
+  "date": "2026-12-10",
+  "date_display": "DEC 10, 2026",
   "band_key": "beginner",
   "band_label": "Beginner",
-  "rank_requested": "15k",
-  "rank_display": "15K",
-  "problem_id": "73223c77-785a-4ecc-92cc-73373aff6f96",
+  "rank_requested": "13k",
+  "rank_display": "13K",
+  "problem_id": "35ac5e07-d367-4e39-9c01-c4242ad60c26",
   "description": "Black to play",
   "player": "black",
   "board_size": 19,
@@ -93,20 +93,26 @@
   ],
   "stones": [
     {
-      "x": 92,
+      "x": 132,
       "y": 182,
       "c": "B",
       "r": 14
     },
     {
-      "x": 252,
-      "y": 142,
+      "x": 172,
+      "y": 182,
       "c": "B",
       "r": 14
     },
     {
-      "x": 252,
-      "y": 182,
+      "x": 212,
+      "y": 222,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 212,
+      "y": 262,
       "c": "B",
       "r": 14
     },
@@ -117,54 +123,106 @@
       "r": 14
     },
     {
-      "x": 92,
+      "x": 292,
+      "y": 262,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 332,
+      "y": 182,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 172,
       "y": 222,
       "c": "W",
       "r": 14
     },
     {
-      "x": 92,
+      "x": 212,
+      "y": 182,
+      "c": "W",
+      "r": 14
+    },
+    {
+      "x": 252,
+      "y": 222,
+      "c": "W",
+      "r": 14
+    },
+    {
+      "x": 252,
       "y": 262,
       "c": "W",
       "r": 14
     },
     {
-      "x": 132,
+      "x": 292,
       "y": 182,
       "c": "W",
       "r": 14
     },
     {
-      "x": 212,
-      "y": 182,
-      "c": "W",
-      "r": 14
-    },
-    {
-      "x": 212,
+      "x": 332,
       "y": 222,
+      "c": "W",
+      "r": 14
+    },
+    {
+      "x": 332,
+      "y": 302,
       "c": "W",
       "r": 14
     }
   ],
   "moves": [
     {
-      "x": 292,
-      "y": 262,
-      "c": "W",
+      "x": 252,
+      "y": 302,
+      "c": "B",
       "n": 1,
-      "coord": "Q-15",
+      "coord": "P-14",
       "r": 14,
       "ly": 314
+    },
+    {
+      "x": 252,
+      "y": 182,
+      "c": "W",
+      "n": 2,
+      "coord": "P-17",
+      "r": 14,
+      "ly": 338
+    },
+    {
+      "x": 292,
+      "y": 302,
+      "c": "B",
+      "n": 3,
+      "coord": "Q-14",
+      "r": 14,
+      "ly": 362
     }
   ],
   "solution_line": [
     {
       "n": 1,
+      "c": "B",
+      "coord": "P-14"
+    },
+    {
+      "n": 2,
       "c": "W",
-      "coord": "Q-15"
+      "coord": "P-17"
+    },
+    {
+      "n": 3,
+      "c": "B",
+      "coord": "Q-14"
     }
   ],
   "more_moves_label": "",
-  "sgf_content": "(;AB[dd][ec][fb][fd][hc][ic][jb][jd][kc][ob][oc][pd]AW[cc][cd][df][fc][kd][ke][lc][nc][nd]TR[ic]LB[nb:a]LB[pe:b](;W[pe]LB[pf:A]LB[qd:B]C[CORRECT])(;W[nb];B[pf]))"
+  "sgf_content": "(;TR[oe]LB[nb:a]LB[of:b]LB[pb:c]LB[pf:d]LB[qe:e]AB[lc][mc][nd][ne][pd][pe][qc]AW[md][nc][od][oe][pc][qd][qf]PL[B]GPKEY[localchoice]DIFF[20k]HSL[+++++++++++++++++++++++++++++](;B[of]TR[pd]TR[pe]LB[pf:A]LB[oc:B];W[oc](;B[pf]C[CORRECT])(;B[qe];W[pf]))(;B[nb];W[oc])(;B[pb];W[oc]TR[nd]TR[ne])(;B[pf];W[nf])(;B[qe];W[pf]))"
 }
