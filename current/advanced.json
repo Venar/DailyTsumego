@@ -1,56 +1,56 @@
 {
   "schema_version": 1,
-  "date": "2026-12-14",
-  "date_display": "DEC 14, 2026",
+  "date": "2026-12-15",
+  "date_display": "DEC 15, 2026",
   "band_key": "advanced",
   "band_label": "Advanced",
-  "rank_requested": "2k",
-  "rank_display": "2K",
-  "problem_id": "a85e9464-b28b-484c-b280-4f0d3c77863a",
+  "rank_requested": "3k",
+  "rank_display": "3K",
+  "problem_id": "d77e3144-1e7b-4e1c-9a31-a35e2f28ebcc",
   "description": "Black to play",
   "player": "black",
   "board_size": 19,
   "crop": {
-    "x": 0,
+    "x": 10,
     "y": 0,
     "side": 9
   },
   "grid_x": [
     {
       "p": 92,
-      "l": "A"
+      "l": "L"
     },
     {
       "p": 132,
-      "l": "B"
+      "l": "M"
     },
     {
       "p": 172,
-      "l": "C"
+      "l": "N"
     },
     {
       "p": 212,
-      "l": "D"
+      "l": "O"
     },
     {
       "p": 252,
-      "l": "E"
+      "l": "P"
     },
     {
       "p": 292,
-      "l": "F"
+      "l": "Q"
     },
     {
       "p": 332,
-      "l": "G"
+      "l": "R"
     },
     {
       "p": 372,
-      "l": "H"
+      "l": "S"
     },
     {
       "p": 412,
-      "l": "J"
+      "l": "T"
     }
   ],
   "grid_y": [
@@ -93,8 +93,68 @@
   ],
   "stones": [
     {
-      "x": 292,
+      "x": 132,
+      "y": 142,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 132,
       "y": 182,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 132,
+      "y": 222,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 172,
+      "y": 222,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 212,
+      "y": 182,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 212,
+      "y": 262,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 252,
+      "y": 182,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 252,
+      "y": 262,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 292,
+      "y": 262,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 332,
+      "y": 222,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 372,
+      "y": 142,
       "c": "B",
       "r": 14
     },
@@ -105,82 +165,88 @@
       "r": 14
     },
     {
-      "x": 212,
+      "x": 372,
       "y": 222,
       "c": "B",
       "r": 14
     },
     {
-      "x": 292,
-      "y": 222,
-      "c": "B",
-      "r": 14
-    },
-    {
-      "x": 132,
-      "y": 262,
-      "c": "B",
+      "x": 172,
+      "y": 142,
+      "c": "W",
       "r": 14
     },
     {
       "x": 172,
-      "y": 262,
-      "c": "B",
-      "r": 14
-    },
-    {
-      "x": 212,
-      "y": 262,
-      "c": "B",
-      "r": 14
-    },
-    {
-      "x": 172,
-      "y": 382,
-      "c": "B",
-      "r": 14
-    },
-    {
-      "x": 212,
       "y": 182,
+      "c": "W",
+      "r": 14
+    },
+    {
+      "x": 212,
+      "y": 142,
+      "c": "W",
+      "r": 14
+    },
+    {
+      "x": 212,
+      "y": 222,
       "c": "W",
       "r": 14
     },
     {
       "x": 252,
+      "y": 222,
+      "c": "W",
+      "r": 14
+    },
+    {
+      "x": 292,
       "y": 182,
       "c": "W",
       "r": 14
     },
     {
-      "x": 132,
+      "x": 292,
       "y": 222,
       "c": "W",
       "r": 14
     },
     {
-      "x": 172,
-      "y": 222,
+      "x": 332,
+      "y": 142,
+      "c": "W",
+      "r": 14
+    },
+    {
+      "x": 332,
+      "y": 182,
+      "c": "W",
+      "r": 14
+    },
+    {
+      "x": 372,
+      "y": 102,
       "c": "W",
       "r": 14
     }
   ],
   "moves": [
     {
-      "x": 132,
-      "y": 142,
+      "x": 332,
+      "y": 102,
       "c": "B",
       "n": 1,
-      "coord": "B-18",
+      "coord": "R-19",
       "r": 14,
       "ly": 314
     },
     {
-      "x": 172,
-      "y": 182,
+      "x": 292,
+      "y": 102,
       "c": "W",
       "n": 2,
-      "coord": "C-17",
+      "coord": "Q-19",
       "r": 14,
       "ly": 338
     },
@@ -189,25 +255,25 @@
       "y": 142,
       "c": "B",
       "n": 3,
-      "coord": "E-18",
+      "coord": "P-18",
       "r": 14,
       "ly": 362
     },
     {
-      "x": 212,
-      "y": 142,
+      "x": 252,
+      "y": 102,
       "c": "W",
       "n": 4,
-      "coord": "D-18",
+      "coord": "P-19",
       "r": 14,
       "ly": 386
     },
     {
-      "x": 292,
-      "y": 142,
+      "x": 172,
+      "y": 102,
       "c": "B",
       "n": 5,
-      "coord": "F-18",
+      "coord": "N-19",
       "r": 14,
       "ly": 410
     }
@@ -216,29 +282,29 @@
     {
       "n": 1,
       "c": "B",
-      "coord": "B-18"
+      "coord": "R-19"
     },
     {
       "n": 2,
       "c": "W",
-      "coord": "C-17"
+      "coord": "Q-19"
     },
     {
       "n": 3,
       "c": "B",
-      "coord": "E-18"
+      "coord": "P-18"
     },
     {
       "n": 4,
       "c": "W",
-      "coord": "D-18"
+      "coord": "P-19"
     },
     {
       "n": 5,
       "c": "B",
-      "coord": "F-18"
+      "coord": "N-19"
     }
   ],
   "more_moves_label": "",
-  "sgf_content": "(;GM[1]FF[4]SZ[19]AW[dc][ec][bd][cd]AB[fc][hc][dd][fd][be][ce][de][ch](;B[bb];W[cc](;B[eb];W[db];B[fb]C[CORRECT])(;B[ad];W[ac];B[ae];W[bc];B[eb];W[db](;B[fb];W[ba](;B[ab]C[CORRECT])(;B[ca]WV[];W[ab]))(;B[fa];W[ba](;B[ab]C[CORRECT])(;B[ca];W[ab]))(;B[gb];W[ea];B[fb];W[ba](;B[ab]C[CORRECT])(;B[ca];W[ab])))(;B[fb](;W[eb](;B[ad];W[ac](;B[ae];W[bc](;B[cb];W[ba](;B[ab];W[da](;B[fa];W[ea];B[ca]C[CORRECT])(;B[ed]WV[];W[ca])(;B[ca]WV[];W[db]))(;B[ca]WV[];W[ab](;B[ea];W[da])(;B[aa];W[ea])))(;B[ea]WV[];W[da](;B[cb];W[ba](;B[ca];W[ab])(;B[fa];W[ab])(;B[ab];W[fa](;B[ed];W[ca])(;B[ga];W[ea](;B[gb];W[ca])(;B[ca];W[gb]))))(;B[ca];W[cb];B[db];W[ab];B[ba];W[da])))(;B[ea];W[da](;B[cb];W[ba](;B[ab];W[ae](;B[fa]C[CORRECT])(;B[ca];W[fa]))(;B[ae]WV[];W[bc](;B[fa];W[ab])(;B[ab];W[fa](;B[ca];W[db])(;B[ga];W[ea](;B[gb];W[ca])(;B[ca];W[gb]))(;B[gb];W[ca])))(;B[fa]WV[];W[ab];B[ca];W[bc]))(;B[ab];W[ae];B[cb];W[fa];B[ba]C[CORRECT])(;B[ae]WV[];W[bc];B[cb];W[ba](;B[ab];W[fa](;B[ed];W[ca])(;B[ca];W[db])(;B[ga];W[ea](;B[ca];W[gb])(;B[gb];W[ca]))(;B[gb];W[ca]))(;B[ca];W[ab])))(;B[cb];W[ba](;B[ea];W[da](;B[ab];W[ae];B[fa]C[CORRECT])(;B[fa]WV[];W[ab];B[ca];W[db])(;B[ae]WV[];W[bc];B[ab];W[fa](;B[gb];W[ca])(;B[ga];W[ea](;B[ca];W[gb])(;B[gb];W[ca]))))(;B[ab];W[ae](;B[ea];W[da];B[fa]C[CORRECT])(;B[ca]WV[];W[da]))(;B[ae];W[bc];B[ab];W[da];B[fa];W[ea];B[ca]C[CORRECT])(;B[ca]WV[];W[ab](;B[ea];W[da];B[db];W[bc])(;B[aa])))(;B[ab];W[ae](;B[cb](;W[ba](;B[ea];W[da];B[fa]C[CORRECT])(;B[ca]WV[];W[da]))(;W[ea](;B[ca]C[CORRECT])(;B[ba];W[ca])))(;B[ea];W[da];B[cb](;W[ba](;B[fa]C[CORRECT])(;B[ca]WV[];W[db]))(;W[fa];B[ba]C[CORRECT]))))(;B[cb];W[ab](;B[ad];W[bc];B[ba]C[CORRECT])(;B[ba];W[ad](;B[ea];W[da];B[fa];W[db];B[bc]C[CORRECT])(;B[da];W[ea];B[db]C[CORRECT])(;B[bc];W[ea](;B[ed];W[ac](;B[da];W[db])(;B[fa];W[da])(;B[ae];W[da]))(;B[fa];W[ac](;B[da];W[db])(;B[ed];W[da])(;B[ae];W[da]))(;B[ae];W[ac](;B[da];W[db])(;B[ed];W[da])(;B[fa];W[da]))(;B[ac];W[db](;B[ed];W[ca])(;B[fa];W[ca])(;B[ae];W[ca]))(;B[da];W[db])))(;B[ea];W[da](;B[ad];W[bc](;B[ba];W[fa](;B[ca]C[CORRECT])(;B[ga]WV[];W[ca])(;B[gb]WV[];W[ca]))(;B[ca]WV[];W[ba]))(;B[ba];W[ad](;B[fa];W[db];B[bc]C[CORRECT])(;B[bc]WV[];W[fa]))(;B[fa]WV[];W[ba](;B[ca];W[bc])(;B[ac];W[bc])(;B[db];W[bc]))(;B[ac]WV[];W[ad](;B[aa];W[fa];B[ca];W[bc](;B[ed];W[ab])(;B[ae];W[ab]))(;B[ca];W[fa];B[aa];W[bc];B[ae];W[ab])(;B[bc];W[fa];B[aa];W[ca](;B[ed];W[ba];B[ae];W[ab])(;B[ae];W[ba];B[ed];W[ab]))))(;B[ac]WV[];W[bc];B[aa];W[ad](;B[ca];W[da])(;B[ea];W[da];B[fa];W[db])(;B[da];W[ea])))(;B[ea];W[da](;B[cb];W[ab](;B[ad]WV[];W[bc](;B[ba];W[fa](;B[ca]C[CORRECT])(;B[ae]C[CORRECT])(;B[gb];W[ca])(;B[ga];W[ca]))(;B[ca];W[ba]))(;B[ba];W[ad](;B[fa];W[db];B[bc]C[CORRECT])(;B[bc]WV[];W[fa]))(;B[ca]WV[];W[fa](;B[ad];W[ac](;B[ae];W[ba])(;B[ba];W[ae]))(;B[ac];W[ad](;B[aa];W[bc])(;B[bc];W[aa])))(;B[fa]WV[];W[ba](;B[ca];W[bc])(;B[ac];W[bc])(;B[db];W[bc])))(;B[ab];W[ad];B[cb];W[fa](;B[ba]C[CORRECT])(;B[ca]C[CORRECT])(;B[ed];W[ba];B[ca]C[CORRECT])(;B[ae];W[ba];B[ca]C[CORRECT])(;B[gb];W[ba];B[ca]C[CORRECT]))(;B[ad];W[ac](;B[cb];W[ba](;B[ab];W[ae](;B[fa]C[CORRECT])(;B[bc]WV[];W[fa])(;B[ca]WV[];W[db]))(;B[ae]WV[];W[bc](;B[ab];W[fa](;B[ga];W[ca])(;B[ca];W[db])(;B[gb];W[ca]))(;B[ca];W[ab])(;B[fa];W[ab]))(;B[ca]WV[];W[fa];B[ae];W[ab]))(;B[ab];W[ae];B[cb];W[fa](;B[ba]C[CORRECT])(;B[gb]WV[];W[ba];B[ga];W[ca])(;B[ga]WV[];W[ba])))))(;W[ab];B[ba];W[eb](;B[cb];W[ad];B[ea];W[da];B[fa];W[db];B[bc]C[CORRECT])(;B[ea];W[da];B[cb];W[fa];B[ad];W[ac];B[ae];W[bc];B[ca]C[CORRECT])))(;B[cb];W[fb](;B[gb];W[db](;B[fa];W[ea];B[eb])(;B[ab];W[ac];B[fa];W[ea];B[eb])(;B[ad];W[ac](;B[fa];W[ea];B[eb])(;B[ae];W[bc];B[fa];W[ea];B[eb];W[ba])))(;B[db];W[eb];B[gb];W[ac](;B[ab];W[ba])(;B[fa];W[ea](;B[ba];W[da](;B[ca];W[ab])(;B[ab];W[bc];B[ed];W[ga]))(;B[ab];W[ba])))))(;B[eb];W[db];B[bb];W[bc](;B[ab];W[fb];B[gb];W[ea](;B[ad]C[CORRECT])(;B[cb];W[cc]))(;B[cb]WV[];W[ab](;B[ba];W[fb](;B[cc];W[ea];B[gb];W[ca])(;B[gb];W[ea];B[cc];W[ca])(;B[ea];W[cc];B[gb];W[da];B[fa];W[ad]))(;B[ad];W[cc](;B[ba];W[fb];B[gb];W[ea];B[ga];W[fa];B[da])(;B[fb];W[ba])(;B[fa];W[ba]))(;B[fb];W[da](;B[ba];W[ad])(;B[ca];W[ad])))(;B[ad]WV[];W[ab];B[cb];W[cc])(;B[fb]WV[];W[cb])(;B[fa]WV[];W[cb]))(;B[ad]WV[];W[bb](;B[bc];W[cc];B[ab];W[ac])(;B[ab];W[bc](;B[ac];W[fb];B[gb];W[ea](;B[cb];W[db];B[ba];W[cc];B[ca];W[da])(;B[db];W[cb])(;B[ga];W[cb]))(;B[fb];W[ac](;B[db];W[eb];B[ea];W[cb];B[da];W[ca])(;B[ca];W[cb])(;B[da];W[db])(;B[cb];W[db])))(;B[fb];W[ac](;B[cc];W[bc];B[db];W[eb];B[ea];W[cb];B[da];W[ca])(;B[db];W[eb](;B[ea];W[cc])(;B[cc];W[bc];B[ea];W[cb];B[da];W[ca]))(;B[ca];W[cb])))(;B[cb]WV[];W[bb](;B[ab];W[bc](;B[ad];W[db];B[ac];W[fb];B[gb];W[fa];B[ba];W[cc])(;B[da];W[fb];B[gb];W[ea];B[ad];W[db];B[ac];W[ca])(;B[fb];W[db])(;B[eb];W[db]))(;B[ba];W[cc](;B[ab];W[bc](;B[fb];W[da])(;B[fa];W[da])(;B[eb];W[db];B[da];W[fb]))(;B[fb];W[db])(;B[eb];W[db])(;B[fa];W[da]))(;B[ad];W[db](;B[ab];W[bc];B[ac];W[fb];B[gb];W[fa];B[ba];W[cc])(;B[bc];W[cc](;B[ac];W[ab])(;B[ab];W[ca](;B[fb];W[aa])(;B[ac];W[fb](;B[gb];W[fa])(;B[ea];W[gb];B[hb];W[ba])(;B[ba];W[hb](;B[ib];W[gc];B[gd];W[gb](;B[ic];W[ea])(;B[id];W[ea])(;B[jc];W[ea]))(;B[gb];W[ga];B[gc];W[ib]))))))(;B[fb];W[cc](;B[ab];W[bc];B[da];W[ea];B[eb];W[db];B[fa];W[ca])(;B[ac];W[ad];B[da];W[ea];B[eb];W[db];B[fa];W[ca])))(;B[fb]WV[];W[bb])(;B[cc]WV[];W[bc]))"
+  "sgf_content": "(;FF[4]GM[1]SZ[19]PL[B]AB[lb][lc][ld][md][nc][ne][oc][oe][pe][qd][rb][rc][rd]AW[mb][mc][nb][nd][od][pc][pd][qb][qc][ra](;B[qa](;W[pa];B[ob](;W[oa];B[ma]C[CORRECT])(;W[ma](;B[la]C[CORRECT])(;B[oa]C[CORRECT])))(;W[ob];B[pa];W[ma];B[oa]C[CORRECT]))(;B[pa];W[oa](;B[ma];W[pb])(;B[qa];W[pb];B[qa];W[ma]))(;B[ob];W[oa];B[qa];W[pb])(;B[ma];W[ob]))"
 }
