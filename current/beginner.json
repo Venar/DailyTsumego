@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "date": "2026-12-20",
-  "date_display": "DEC 20, 2026",
+  "date": "2026-12-21",
+  "date_display": "DEC 21, 2026",
   "band_key": "beginner",
   "band_label": "Beginner",
   "rank_requested": "13k",
   "rank_display": "13K",
-  "problem_id": "8c597a9b-a1f8-4b18-be2f-ab35e6ca7320",
+  "problem_id": "815de79c-ad5f-494f-9ee3-df3c37cadce3",
   "description": "Black to play",
   "player": "black",
   "board_size": 19,
@@ -93,7 +93,13 @@
   ],
   "stones": [
     {
-      "x": 172,
+      "x": 92,
+      "y": 182,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 132,
       "y": 142,
       "c": "B",
       "r": 14
@@ -105,38 +111,32 @@
       "r": 14
     },
     {
-      "x": 212,
-      "y": 182,
+      "x": 172,
+      "y": 222,
       "c": "B",
       "r": 14
     },
     {
       "x": 252,
-      "y": 182,
-      "c": "B",
-      "r": 14
-    },
-    {
-      "x": 292,
-      "y": 102,
-      "c": "B",
-      "r": 14
-    },
-    {
-      "x": 292,
       "y": 222,
       "c": "B",
       "r": 14
     },
     {
-      "x": 332,
-      "y": 142,
+      "x": 252,
+      "y": 262,
       "c": "B",
       "r": 14
     },
     {
       "x": 332,
       "y": 222,
+      "c": "B",
+      "r": 14
+    },
+    {
+      "x": 332,
+      "y": 302,
       "c": "B",
       "r": 14
     },
@@ -147,15 +147,9 @@
       "r": 14
     },
     {
-      "x": 412,
-      "y": 182,
-      "c": "B",
-      "r": 14
-    },
-    {
-      "x": 412,
-      "y": 222,
-      "c": "B",
+      "x": 172,
+      "y": 142,
+      "c": "W",
       "r": 14
     },
     {
@@ -165,24 +159,6 @@
       "r": 14
     },
     {
-      "x": 252,
-      "y": 142,
-      "c": "W",
-      "r": 14
-    },
-    {
-      "x": 292,
-      "y": 182,
-      "c": "W",
-      "r": 14
-    },
-    {
-      "x": 332,
-      "y": 102,
-      "c": "W",
-      "r": 14
-    },
-    {
       "x": 332,
       "y": 182,
       "c": "W",
@@ -197,76 +173,84 @@
     {
       "x": 372,
       "y": 182,
-      "c": "W",
-      "r": 14
-    },
-    {
-      "x": 412,
-      "y": 142,
       "c": "W",
       "r": 14
     }
   ],
   "moves": [
     {
-      "x": 372,
-      "y": 102,
+      "x": 292,
+      "y": 142,
       "c": "B",
       "n": 1,
-      "coord": "S-19",
+      "coord": "Q-18",
       "r": 14,
       "ly": 314
     },
     {
       "x": 292,
-      "y": 142,
+      "y": 182,
       "c": "W",
       "n": 2,
-      "coord": "Q-18",
+      "coord": "Q-17",
       "r": 14,
       "ly": 338
+    },
+    {
+      "x": 252,
+      "y": 142,
+      "c": "B",
+      "n": 3,
+      "coord": "P-18",
+      "r": 14,
+      "ly": 362
+    },
+    {
+      "x": 252,
+      "y": 182,
+      "c": "W",
+      "n": 4,
+      "coord": "P-17",
+      "r": 14,
+      "ly": 386
     },
     {
       "x": 212,
       "y": 102,
       "c": "B",
-      "n": 3,
+      "n": 5,
       "coord": "O-19",
       "r": 14,
-      "ly": 362
-    },
-    {
-      "x": 332,
-      "y": 102,
-      "c": "W",
-      "n": 4,
-      "coord": "R-19",
-      "r": 14,
-      "ly": 386
+      "ly": 410
     }
   ],
   "solution_line": [
     {
       "n": 1,
       "c": "B",
-      "coord": "S-19"
+      "coord": "Q-18"
     },
     {
       "n": 2,
       "c": "W",
-      "coord": "Q-18"
+      "coord": "Q-17"
     },
     {
       "n": 3,
       "c": "B",
-      "coord": "O-19"
+      "coord": "P-18"
     },
     {
       "n": 4,
       "c": "W",
-      "coord": "R-19"
+      "coord": "P-17"
+    },
+    {
+      "n": 5,
+      "c": "B",
+      "coord": "O-19"
     }
   ],
   "more_moves_label": "",
-  "sgf_content": "(;FF[4]GM[1]SZ[19]AB[mb][mc][nc][oc][pa][pd][qb][qd][rd][sc][sd]AW[nb][ob][pc][qa][qc][rb][rc][sb](;B[ra](;W[pb](;B[na];W[qa]C[CORRECT])(;B[qa];W[na]))(;W[na](;B[pb]C[CORRECT])(;B[qa];W[pb])(;B[ma];W[pb])))(;B[pb];W[oa])(;B[na];W[pb]))"
+  "sgf_content": "(;FF[4]GM[1]SZ[19]AB[kc][lb][mc][md][od][oe][qd][qf][rd]AW[mb][nb][qc][rb][rc](;B[pb];W[pc](;B[ob];W[oc](;B[na]C[CORRECT])(;B[ma]C[CORRECT])(;B[nc]C[CORRECT]))(;B[oc];W[ob]))(;B[ob];W[pb](;B[oc];W[pa])(;B[oa];W[oc];B[nc];W[pc]))(;B[sc];W[pb];B[oc];W[ob]))"
 }
